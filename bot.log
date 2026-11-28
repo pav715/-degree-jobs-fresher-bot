@@ -5475,3 +5475,13 @@
 [2026-11-28 10:41:14]   Sent: [LinkedIn] Billing Assistant @ Nextenti Tech Private Limited | Hyderabad, Telangana, India
 [2026-11-28 10:41:14] Done. Sent 4 new jobs. Total tracked: 690
 [2026-11-28 10:41:14] Single-run cycle complete. Exiting.
+[2026-11-28 21:48:25] ============================================================
+[2026-11-28 21:48:25]   Degree Jobs Fresher - Telegram Bot
+[2026-11-28 21:48:25]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-11-28 21:48:25]   CHECK INTERVAL: Every 10 minutes
+[2026-11-28 21:48:25] ============================================================
+[2026-11-28 21:48:25] Loaded 690 previously seen jobs.
+[2026-11-28 21:48:25] Window: sending jobs posted after 2026-11-28T10:39:22.519040
+[2026-11-28 21:48:25] Checking for new fresher jobs from LinkedIn...
+[2026-11-28 21:50:33] No new jobs found. Total tracked: 690
+[2026-11-28 21:50:33] Single-run cycle complete. Exiting.
