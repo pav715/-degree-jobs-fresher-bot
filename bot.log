@@ -5529,3 +5529,15 @@
 [2026-11-30 11:58:45]   Sent: [LinkedIn] Recruiter @ Freyr Solutions | Hyderabad, Telangana, India
 [2026-11-30 11:58:45] Done. Sent 10 new jobs. Total tracked: 702
 [2026-11-30 11:58:45] Single-run cycle complete. Exiting.
+[2026-12-01 04:48:24] ============================================================
+[2026-12-01 04:48:24]   Degree Jobs Fresher - Telegram Bot
+[2026-12-01 04:48:24]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-01 04:48:24]   CHECK INTERVAL: Every 10 minutes
+[2026-12-01 04:48:24] ============================================================
+[2026-12-01 04:48:24] Loaded 702 previously seen jobs.
+[2026-12-01 04:48:24] Window: sending jobs posted after 2026-11-30T11:56:30.853263
+[2026-12-01 04:48:24] Checking for new fresher jobs from LinkedIn...
+[2026-12-01 04:50:11] Found 1 new jobs! Sending to Telegram...
+[2026-12-01 04:50:14]   Sent: [LinkedIn] Credit & Financial Analyst – CMA Data, Project Reports (DPR) & MSME Loans @ Techdome | Hyderabad, Telangana, India
+[2026-12-01 04:50:14] Done. Sent 1 new jobs. Total tracked: 703
+[2026-12-01 04:50:14] Single-run cycle complete. Exiting.
