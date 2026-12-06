@@ -5613,3 +5613,17 @@
 [2026-12-05 21:57:14] Checking for new fresher jobs from LinkedIn...
 [2026-12-05 21:58:41] No new jobs found. Total tracked: 712
 [2026-12-05 21:58:41] Single-run cycle complete. Exiting.
+[2026-12-06 10:37:24] ============================================================
+[2026-12-06 10:37:24]   Degree Jobs Fresher - Telegram Bot
+[2026-12-06 10:37:24]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-06 10:37:24]   CHECK INTERVAL: Every 10 minutes
+[2026-12-06 10:37:24] ============================================================
+[2026-12-06 10:37:24] Loaded 712 previously seen jobs.
+[2026-12-06 10:37:24] Window: sending jobs posted after 2026-12-05T21:57:14.505807
+[2026-12-06 10:37:24] Checking for new fresher jobs from LinkedIn...
+[2026-12-06 10:38:50] Found 3 new jobs! Sending to Telegram...
+[2026-12-06 10:38:53]   Sent: [LinkedIn] Business Development & Brand Communications Associate @ Adiro Academy | Hyderabad, Telangana, India
+[2026-12-06 10:38:56]   Sent: [LinkedIn] Tax Consultant I/II- Australia Individual Tax-Hyderabad @ Deloitte | Hyderabad, Telangana, India
+[2026-12-06 10:38:59]   Sent: [LinkedIn] HR Trainee – Recruitment @ ThinkWise Consulting LLP | Hyderabad, Telangana, India
+[2026-12-06 10:38:59] Done. Sent 3 new jobs. Total tracked: 715
+[2026-12-06 10:38:59] Single-run cycle complete. Exiting.
