@@ -5637,3 +5637,19 @@
 [2026-12-06 21:58:36] Checking for new fresher jobs from LinkedIn...
 [2026-12-06 21:59:50] No new jobs found. Total tracked: 715
 [2026-12-06 21:59:50] Single-run cycle complete. Exiting.
+[2026-12-07 11:49:16] ============================================================
+[2026-12-07 11:49:16]   Degree Jobs Fresher - Telegram Bot
+[2026-12-07 11:49:16]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-07 11:49:16]   CHECK INTERVAL: Every 10 minutes
+[2026-12-07 11:49:16] ============================================================
+[2026-12-07 11:49:16] Loaded 715 previously seen jobs.
+[2026-12-07 11:49:16] Window: sending jobs posted after 2026-12-06T21:58:36.360607
+[2026-12-07 11:49:16] Checking for new fresher jobs from LinkedIn...
+[2026-12-07 11:50:31] Found 5 new jobs! Sending to Telegram...
+[2026-12-07 11:50:34]   Sent: [LinkedIn] GRC Analyst – Governance, Risk & Compliance @ Deep Trace Cybernetics | Hyderabad, Telangana, India
+[2026-12-07 11:50:36]   Sent: [LinkedIn] Executive - Creative Designer @ ITC Limited - Foods Business Division (24 Mantra Organic) | Hyderabad, Telangana, India
+[2026-12-07 11:50:39]   Sent: [LinkedIn] Security Analyst – VAPT @ Deep Trace Cybernetics | Hyderabad, Telangana, India
+[2026-12-07 11:50:42]   Sent: [LinkedIn] Talent Acquisition Trainee @ Ariqt Global Technologies | Hyderabad, Telangana, India
+[2026-12-07 11:50:45]   Sent: [LinkedIn] Junior Concurrent Audit Associate @ Bhagyalakshmi & Co | Hyderabad, Telangana, India
+[2026-12-07 11:50:45] Done. Sent 5 new jobs. Total tracked: 720
+[2026-12-07 11:50:45] Single-run cycle complete. Exiting.
