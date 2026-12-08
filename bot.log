@@ -5663,3 +5663,13 @@
 [2026-12-08 03:39:49] Checking for new fresher jobs from LinkedIn...
 [2026-12-08 03:40:55] No new jobs found. Total tracked: 720
 [2026-12-08 03:40:55] Single-run cycle complete. Exiting.
+[2026-12-08 18:51:52] ============================================================
+[2026-12-08 18:51:52]   Degree Jobs Fresher - Telegram Bot
+[2026-12-08 18:51:52]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-08 18:51:52]   CHECK INTERVAL: Every 10 minutes
+[2026-12-08 18:51:52] ============================================================
+[2026-12-08 18:51:52] Loaded 720 previously seen jobs.
+[2026-12-08 18:51:52] Window: sending jobs posted after 2026-12-08T03:39:49.958429
+[2026-12-08 18:51:52] Checking for new fresher jobs from LinkedIn...
+[2026-12-08 18:53:58] No new jobs found. Total tracked: 720
+[2026-12-08 18:53:58] Single-run cycle complete. Exiting.
