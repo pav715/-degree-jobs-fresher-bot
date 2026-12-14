@@ -5756,3 +5756,16 @@
 [2026-12-13 16:18:12]   Sent: [LinkedIn] Associate / Sr Associate - Query Management - iRefer @ Firstsource | Hyderabad, Telangana, India
 [2026-12-13 16:18:12] Done. Sent 4 new jobs. Total tracked: 746
 [2026-12-13 16:18:12] Single-run cycle complete. Exiting.
+[2026-12-14 17:44:08] ============================================================
+[2026-12-14 17:44:08]   Degree Jobs Fresher - Telegram Bot
+[2026-12-14 17:44:08]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-14 17:44:08]   CHECK INTERVAL: Every 10 minutes
+[2026-12-14 17:44:08] ============================================================
+[2026-12-14 17:44:08] Loaded 746 previously seen jobs.
+[2026-12-14 17:44:08] Window: sending jobs posted after 2026-12-13T16:16:30.552148
+[2026-12-14 17:44:08] Checking for new fresher jobs from LinkedIn...
+[2026-12-14 17:45:14] Found 2 new jobs! Sending to Telegram...
+[2026-12-14 17:45:17]   Sent: [LinkedIn] Java Developer (Freshers) @ Artmac | Hyderabad, Telangana, India
+[2026-12-14 17:45:20]   Sent: [LinkedIn] Team Leader @ Bank of America | Hyderabad, Telangana, India
+[2026-12-14 17:45:20] Done. Sent 2 new jobs. Total tracked: 748
+[2026-12-14 17:45:20] Single-run cycle complete. Exiting.
