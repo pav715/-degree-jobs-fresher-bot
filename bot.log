@@ -5802,3 +5802,16 @@
 [2026-12-16 22:14:51] Checking for new fresher jobs from LinkedIn...
 [2026-12-16 22:16:16] No new jobs found. Total tracked: 749
 [2026-12-16 22:16:16] Single-run cycle complete. Exiting.
+[2026-12-17 08:39:03] ============================================================
+[2026-12-17 08:39:03]   Degree Jobs Fresher - Telegram Bot
+[2026-12-17 08:39:03]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-17 08:39:03]   CHECK INTERVAL: Every 10 minutes
+[2026-12-17 08:39:03] ============================================================
+[2026-12-17 08:39:03] Loaded 749 previously seen jobs.
+[2026-12-17 08:39:03] Window: sending jobs posted after 2026-12-16T22:14:51.358624
+[2026-12-17 08:39:03] Checking for new fresher jobs from LinkedIn...
+[2026-12-17 08:40:23] Found 2 new jobs! Sending to Telegram...
+[2026-12-17 08:40:26]   Sent: [LinkedIn] Software Engineer - AI First @ Bonterra | Hyderabad, Telangana, India
+[2026-12-17 08:40:29]   Sent: [LinkedIn] Human Resources Specialist @ Loyalty Juggernaut | Hyderabad, Telangana, India
+[2026-12-17 08:40:29] Done. Sent 2 new jobs. Total tracked: 751
+[2026-12-17 08:40:29] Single-run cycle complete. Exiting.
