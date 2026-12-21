@@ -5901,3 +5901,20 @@
 [2026-12-20 15:43:33] Checking for new fresher jobs from LinkedIn...
 [2026-12-20 15:45:29] No new jobs found. Total tracked: 764
 [2026-12-20 15:45:29] Single-run cycle complete. Exiting.
+[2026-12-21 09:16:39] ============================================================
+[2026-12-21 09:16:39]   Degree Jobs Fresher - Telegram Bot
+[2026-12-21 09:16:39]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-21 09:16:39]   CHECK INTERVAL: Every 10 minutes
+[2026-12-21 09:16:39] ============================================================
+[2026-12-21 09:16:39] Loaded 764 previously seen jobs.
+[2026-12-21 09:16:39] Window: sending jobs posted after 2026-12-20T15:43:33.594172
+[2026-12-21 09:16:39] Checking for new fresher jobs from LinkedIn...
+[2026-12-21 09:19:06] Found 6 new jobs! Sending to Telegram...
+[2026-12-21 09:19:08]   Sent: [LinkedIn] Clinical Research Associate (Fresher) @ ClinoGenesis Research Institute | Hyderabad, Telangana, India
+[2026-12-21 09:19:11]   Sent: [LinkedIn] Accountant @ BeeHyv Software | Hyderabad, Telangana, India
+[2026-12-21 09:19:14]   Sent: [LinkedIn] Talent Acquisition Trainee @ Teamware Solutions | Hyderabad, Telangana, India
+[2026-12-21 09:19:16]   Sent: [LinkedIn] Business Development - Vaccines Business @ Biological E. Limited | Hyderabad, Telangana, India
+[2026-12-21 09:19:19]   Sent: [LinkedIn] Food And Beverage Guest Service Associate @ Suba Group Of Hotels | Hyderabad, Telangana, India
+[2026-12-21 09:19:22]   Sent: [LinkedIn] Business Development - Field sales @ Zigsaw | Hyderabad, Telangana, India
+[2026-12-21 09:19:22] Done. Sent 6 new jobs. Total tracked: 770
+[2026-12-21 09:19:22] Single-run cycle complete. Exiting.
