@@ -5981,3 +5981,19 @@
 [2026-12-23 17:27:49] Checking for new fresher jobs from LinkedIn...
 [2026-12-23 17:31:20] No new jobs found. Total tracked: 781
 [2026-12-23 17:31:20] Single-run cycle complete. Exiting.
+[2026-12-24 09:01:15] ============================================================
+[2026-12-24 09:01:15]   Degree Jobs Fresher - Telegram Bot
+[2026-12-24 09:01:15]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-24 09:01:15]   CHECK INTERVAL: Every 10 minutes
+[2026-12-24 09:01:15] ============================================================
+[2026-12-24 09:01:15] Loaded 781 previously seen jobs.
+[2026-12-24 09:01:15] Window: sending jobs posted after 2026-12-23T17:27:49.545927
+[2026-12-24 09:01:15] Checking for new fresher jobs from LinkedIn...
+[2026-12-24 09:03:26] Found 5 new jobs! Sending to Telegram...
+[2026-12-24 09:03:29]   Sent: [LinkedIn] Customer Support Executive || 1+ Yrs || Hyderabad @ Innova ESI | Hyderabad, Telangana, India
+[2026-12-24 09:03:32]   Sent: [LinkedIn] EVENT ARCHITECT / DESIGNER @ Namdhari Events N Promotions Pvt. Ltd. | Hyderabad, Telangana, India
+[2026-12-24 09:03:35]   Sent: [LinkedIn] Customer Care Executive – Domestic Banking Voice Process @ Innova ESI | Hyderabad, Telangana, India
+[2026-12-24 09:03:38]   Sent: [LinkedIn] Sales Associate / Sales Interns @ DFAIRS | Hyderabad, Telangana, India
+[2026-12-24 09:03:40]   Sent: [LinkedIn] Talent Acquisition Sourcer @ Cyient Semiconductors | Hyderabad, Telangana, India
+[2026-12-24 09:03:40] Done. Sent 5 new jobs. Total tracked: 786
+[2026-12-24 09:03:40] Single-run cycle complete. Exiting.
