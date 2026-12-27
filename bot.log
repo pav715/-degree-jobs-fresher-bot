@@ -6055,3 +6055,15 @@
 [2026-12-26 16:30:40] Checking for new fresher jobs from LinkedIn...
 [2026-12-26 16:33:01] No new jobs found. Total tracked: 792
 [2026-12-26 16:33:01] Single-run cycle complete. Exiting.
+[2026-12-27 09:03:05] ============================================================
+[2026-12-27 09:03:05]   Degree Jobs Fresher - Telegram Bot
+[2026-12-27 09:03:05]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-27 09:03:05]   CHECK INTERVAL: Every 10 minutes
+[2026-12-27 09:03:05] ============================================================
+[2026-12-27 09:03:05] Loaded 792 previously seen jobs.
+[2026-12-27 09:03:05] Window: sending jobs posted after 2026-12-26T16:30:40.931839
+[2026-12-27 09:03:05] Checking for new fresher jobs from LinkedIn...
+[2026-12-27 09:05:26] Found 1 new jobs! Sending to Telegram...
+[2026-12-27 09:05:29]   Sent: [LinkedIn] Customer Support Specialist @ GLOBAL PLACEMENTS | Hyderabad, Telangana, India
+[2026-12-27 09:05:29] Done. Sent 1 new jobs. Total tracked: 793
+[2026-12-27 09:05:29] Single-run cycle complete. Exiting.
