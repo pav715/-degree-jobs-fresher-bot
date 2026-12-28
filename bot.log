@@ -6077,3 +6077,17 @@
 [2026-12-27 17:01:03] Checking for new fresher jobs from LinkedIn...
 [2026-12-27 17:03:35] No new jobs found. Total tracked: 793
 [2026-12-27 17:03:35] Single-run cycle complete. Exiting.
+[2026-12-28 09:59:46] ============================================================
+[2026-12-28 09:59:46]   Degree Jobs Fresher - Telegram Bot
+[2026-12-28 09:59:46]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-28 09:59:46]   CHECK INTERVAL: Every 10 minutes
+[2026-12-28 09:59:46] ============================================================
+[2026-12-28 09:59:46] Loaded 793 previously seen jobs.
+[2026-12-28 09:59:46] Window: sending jobs posted after 2026-12-27T17:01:03.456759
+[2026-12-28 09:59:46] Checking for new fresher jobs from LinkedIn...
+[2026-12-28 10:01:29] Found 3 new jobs! Sending to Telegram...
+[2026-12-28 10:01:32]   Sent: [LinkedIn] Technical Recruiter @ NTek Software Solutions | Hyderabad, Telangana, India
+[2026-12-28 10:01:35]   Sent: [LinkedIn] Business Setup Consultant @ MSZ Consultancy | Hyderabad, Telangana, India
+[2026-12-28 10:01:38]   Sent: [LinkedIn] Intern- Accounts @ MOL Information Technology | Hyderabad, Telangana, India
+[2026-12-28 10:01:38] Done. Sent 3 new jobs. Total tracked: 796
+[2026-12-28 10:01:38] Single-run cycle complete. Exiting.
