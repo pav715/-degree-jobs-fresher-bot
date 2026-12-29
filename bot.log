@@ -6101,3 +6101,15 @@
 [2026-12-28 20:56:16] Checking for new fresher jobs from LinkedIn...
 [2026-12-28 21:03:17] No new jobs found. Total tracked: 796
 [2026-12-28 21:03:17] Single-run cycle complete. Exiting.
+[2026-12-29 09:46:46] ============================================================
+[2026-12-29 09:46:46]   Degree Jobs Fresher - Telegram Bot
+[2026-12-29 09:46:46]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-29 09:46:46]   CHECK INTERVAL: Every 10 minutes
+[2026-12-29 09:46:46] ============================================================
+[2026-12-29 09:46:46] Loaded 796 previously seen jobs.
+[2026-12-29 09:46:46] Window: sending jobs posted after 2026-12-28T20:56:16.724942
+[2026-12-29 09:46:46] Checking for new fresher jobs from LinkedIn...
+[2026-12-29 09:53:40] Found 1 new jobs! Sending to Telegram...
+[2026-12-29 09:53:43]   Sent: [LinkedIn] Fresher Graduate - English, Hindi @ Square Business Services Pvt Ltd | Hyderabad, Telangana, India
+[2026-12-29 09:53:43] Done. Sent 1 new jobs. Total tracked: 797
+[2026-12-29 09:53:43] Single-run cycle complete. Exiting.
