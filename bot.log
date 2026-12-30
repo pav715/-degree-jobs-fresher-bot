@@ -6123,3 +6123,19 @@
 [2026-12-29 18:09:50] Checking for new fresher jobs from LinkedIn...
 [2026-12-29 18:15:37] No new jobs found. Total tracked: 797
 [2026-12-29 18:15:37] Single-run cycle complete. Exiting.
+[2026-12-30 09:37:56] ============================================================
+[2026-12-30 09:37:56]   Degree Jobs Fresher - Telegram Bot
+[2026-12-30 09:37:56]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2026-12-30 09:37:56]   CHECK INTERVAL: Every 10 minutes
+[2026-12-30 09:37:56] ============================================================
+[2026-12-30 09:37:56] Loaded 797 previously seen jobs.
+[2026-12-30 09:37:56] Window: sending jobs posted after 2026-12-29T18:09:50.638761
+[2026-12-30 09:37:56] Checking for new fresher jobs from LinkedIn...
+[2026-12-30 09:43:50] Found 5 new jobs! Sending to Telegram...
+[2026-12-30 09:43:53]   Sent: [LinkedIn] Process Coordinator @ Multiplier AI | Hyderabad, Telangana, India
+[2026-12-30 09:43:55]   Sent: [LinkedIn] Office Associate @ Cognine Technologies | Hyderabad, Telangana, India
+[2026-12-30 09:43:58]   Sent: [LinkedIn] Tellecaller @ coimbatore balaji transport company | Hyderabad, Telangana, India
+[2026-12-30 09:44:01]   Sent: [LinkedIn] Genome Analyst @ GenepoweRx | Hyderabad, Telangana, India
+[2026-12-30 09:44:03]   Sent: [LinkedIn] Telecaller @ Hansa Research Group | Hyderabad, Telangana, India
+[2026-12-30 09:44:03] Done. Sent 5 new jobs. Total tracked: 802
+[2026-12-30 09:44:03] Single-run cycle complete. Exiting.
