@@ -6182,3 +6182,13 @@
 [2027-01-01 10:02:21]   Sent: [LinkedIn] TCS Hyderabad Is Hiring for Procurement Operations Associate @ Tata Consultancy Services | Hyderabad, Telangana, India
 [2027-01-01 10:02:21] Done. Sent 2 new jobs. Total tracked: 804
 [2027-01-01 10:02:21] Single-run cycle complete. Exiting.
+[2027-01-01 18:21:01] ============================================================
+[2027-01-01 18:21:01]   Degree Jobs Fresher - Telegram Bot
+[2027-01-01 18:21:01]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2027-01-01 18:21:01]   CHECK INTERVAL: Every 10 minutes
+[2027-01-01 18:21:01] ============================================================
+[2027-01-01 18:21:01] Loaded 804 previously seen jobs.
+[2027-01-01 18:21:01] Window: sending jobs posted after 2027-01-01T09:56:59.707113
+[2027-01-01 18:21:01] Checking for new fresher jobs from LinkedIn...
+[2027-01-01 18:26:10] No new jobs found. Total tracked: 804
+[2027-01-01 18:26:10] Single-run cycle complete. Exiting.
