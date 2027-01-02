@@ -6192,3 +6192,15 @@
 [2027-01-01 18:21:01] Checking for new fresher jobs from LinkedIn...
 [2027-01-01 18:26:10] No new jobs found. Total tracked: 804
 [2027-01-01 18:26:10] Single-run cycle complete. Exiting.
+[2027-01-02 09:23:33] ============================================================
+[2027-01-02 09:23:33]   Degree Jobs Fresher - Telegram Bot
+[2027-01-02 09:23:33]   TARGET: Any Degree Freshers | LOCATION: Hyderabad
+[2027-01-02 09:23:33]   CHECK INTERVAL: Every 10 minutes
+[2027-01-02 09:23:33] ============================================================
+[2027-01-02 09:23:33] Loaded 804 previously seen jobs.
+[2027-01-02 09:23:33] Window: sending jobs posted after 2027-01-01T18:21:01.857196
+[2027-01-02 09:23:33] Checking for new fresher jobs from LinkedIn...
+[2027-01-02 09:28:46] Found 1 new jobs! Sending to Telegram...
+[2027-01-02 09:28:48]   Sent: [LinkedIn] Clinical Psychologist @ CJ Konsultants | Hyderabad, Telangana, India
+[2027-01-02 09:28:48] Done. Sent 1 new jobs. Total tracked: 805
+[2027-01-02 09:28:48] Single-run cycle complete. Exiting.
